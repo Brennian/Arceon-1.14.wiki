@@ -34,6 +34,6 @@ Use any slab pattern for the system to use slabs for more detailing.
 
 ![](https://i.imgur.com/H62x09Y.png)
 
-> **//road 44:1 15 3**
+> **//road sandstone_slab 15 3**
 
 ![](https://i.imgur.com/N8m4yJP.png)
