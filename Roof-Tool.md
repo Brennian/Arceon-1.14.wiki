@@ -22,11 +22,11 @@ Use any slab pattern for the system to use slabs for more detailing.
 
 ## **Examples:**
 
-> **//roof wool:14 20 10**
+> **//roof red_wool 20 10**
 
 ![](https://i.imgur.com/BpZeSOG.png)
 
-> **//roof wool:14 20 10 -b**
+> **//roof red_wool 20 10 -b**
 
 ![](https://i.imgur.com/oxXifMG.png)
 
