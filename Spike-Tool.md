@@ -18,14 +18,14 @@ Uses convex selection.
 
 ## **Examples:**
 
-> **//spike wool:14 1 20**
+> **//spike red_wool 1 20**
 
 ![](https://i.imgur.com/iUsWzKg.png)
 
-> **//spike wool:14 1 20 -n**
+> **//spike red_wool 1 20 -n**
 
 ![](https://i.imgur.com/6BFb7oH.png)
 
-> **//spike wool:14 10 30 10**
+> **//spike red_wool 10 30 10**
 
 ![](https://i.imgur.com/5W5yT2R.png)
