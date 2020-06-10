@@ -1,4 +1,4 @@
-**[🡄 back](https://github.com/Brennian/Arceon/wiki)** [1.8-1.13 Wiki]
+**[🡄 1.8-1.13 Wiki](https://github.com/Brennian/Arceon/wiki)**
 
 ## **Downloads**
 
