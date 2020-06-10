@@ -18,40 +18,12 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **UPDATED**
-
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)**
-
-> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)**
-
 ## **Tools**
 
-> **[Rope tool](https://github.com/Brennian/Arceon/wiki/Rope-Tool)** - **NEW**
+> **[Spike tool](https://github.com/Brennian/Arceon-1.14/wiki/Spike-Tool)**
 
-> **[Shadow tool](https://github.com/Brennian/Arceon/wiki/Shadow-Tool)** - **NEW**
+> **[Road tool](https://github.com/Brennian/Arceon-1.14/wiki/Road-Tool)** 
 
-> **[Smooth Snow tool](https://github.com/Brennian/Arceon/wiki/Smooth-Snow-Tool)**
+> **[Roof tool](https://github.com/Brennian/Arceon-1.14/wiki/Roof-Tool)** 
 
-> **[Smear tool](https://github.com/Brennian/Arceon/wiki/Smear-Tool)** - **UPDATED**
-
-> **[Roof tool](https://github.com/Brennian/Arceon/wiki/Roof-Tool)**
-
-> **[Spike tool](https://github.com/Brennian/Arceon/wiki/Spike-Tool)**
-
-> **[Road tool](https://github.com/Brennian/Arceon/wiki/Road-Tool)** 
-
-> **[Loft tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)** 
-
-> **[Terragen](https://github.com/Brennian/Arceon/wiki/Terragen)**
-
-> **[Revolve tool](https://github.com/Brennian/Arceon/wiki/Revolve-Tool)** - **UPDATED**
-
-> **[River tool](https://github.com/Brennian/Arceon/wiki/River-Tool)**
-
-> **[Text tool](https://github.com/Brennian/Arceon/wiki/Text-Tool)** 
-
-> **[Type Replace](https://github.com/Brennian/Arceon/wiki/Type-Replace)** 
-
-> **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Asset-Placer)** - **1.8-1.12 ONLY** 
-
-> **[Experimental tools](https://github.com/Brennian/Arceon/wiki/Experimental-tools)**
+> **[Loft tool](https://github.com/Brennian/Arceon-1.14/wiki/Loft-Tool)** 
