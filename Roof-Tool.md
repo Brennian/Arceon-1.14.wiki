@@ -30,6 +30,6 @@ Use any slab pattern for the system to use slabs for more detailing.
 
 ![](https://i.imgur.com/oxXifMG.png)
 
-> **//roof 44:1 20 10 -b**
+> **//roof sandstone_slab 20 10 -b**
 
 ![](https://i.imgur.com/QvusFYT.png)
