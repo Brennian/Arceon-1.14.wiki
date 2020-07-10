@@ -16,7 +16,7 @@
 
 **`//wiki`**  - sends you a link to this wiki.
 
-**`//suggest`**  - sends you a link to [the suggestions website](https://feedbacky.net/p/arceon).
+**`//suggest`**  - sends you a link to [the suggestions website](https://app.feedbacky.net/b/Arceon-1-14).
 
 ***
 
