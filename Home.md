@@ -20,11 +20,13 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Brushes)** - **UPDATED**
+> **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Brushes)**
 
 ## **Tools**
 
-> **[Revolve tool](https://github.com/Brennian/Arceon-1.14/wiki/Revolve-Tool)** - **UPDATED**
+> **[Type Replace](https://github.com/Brennian/Arceon-1.14/wiki/Type-Replace)** - **UPDATED** 
+
+> **[Revolve tool](https://github.com/Brennian/Arceon-1.14/wiki/Revolve-Tool)**
 
 > **[Spike tool](https://github.com/Brennian/Arceon-1.14/wiki/Spike-Tool)**
 
@@ -34,4 +36,4 @@
 
 > **[Loft tool](https://github.com/Brennian/Arceon-1.14/wiki/Loft-Tool)** 
 
-> **[Experimental tools](https://github.com/Brennian/Arceon-1.14/wiki/Experimental-tools)** - **UPDATED**
+> **[Experimental tools](https://github.com/Brennian/Arceon-1.14/wiki/Experimental-tools)**
