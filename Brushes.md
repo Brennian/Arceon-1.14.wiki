@@ -4,6 +4,8 @@
 
 **Aliases:** `/arcbrush /ab //ab`
 
+> **[Erode Blend brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#erode-blend-brush)**
+
 > **[Cube brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#cube-brush)**
 
 > **[Spike brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#spike-brush)**
