@@ -20,7 +20,7 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Brushes)**
+> **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Brushes)** - **Added Erode Blend Brush** 
 
 ## **Tools**
 
