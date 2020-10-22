@@ -4,7 +4,7 @@
 
 **Aliases:** `/arcbrush /ab //ab`
 
-> **[Erode Blend brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#erode-blend-brush)**
+> **[Erode Blend brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#erode-blend-brush)** - **NEW**
 
 > **[Cube brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#cube-brush)**
 
@@ -17,6 +17,20 @@
 > **[Revolve brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#revolve-brush)**
 
 > **[Boulder brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#boulder-brush)**
+
+***
+
+## **Erode Blend Brush**
+
+**Permission:** `worldedit.brush.erodeblend`
+
+**`/arcbrush erodeblend <size> [type]`**
+
+Erodes, then blend balls terrain.
+
+**Types: ** Fill, Smooth, Lift and Melt.
+
+![](https://i.imgur.com/WDsoRdv.png)
 
 ***
 
