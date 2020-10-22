@@ -28,7 +28,7 @@
 
 Erodes, then blend balls terrain.
 
-**Types: ** Fill, Smooth, Lift and Melt.
+**Types:** Fill, Smooth, Lift and Melt.
 
 ![](https://i.imgur.com/WDsoRdv.png)
 
