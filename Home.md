@@ -24,7 +24,7 @@
 
 ## **Tools**
 
-> **[Type Replace](https://github.com/Brennian/Arceon-1.14/wiki/Smooth-Snow-Tool)** - **UPDATED** 
+> **[Smooth Snow Tool](https://github.com/Brennian/Arceon-1.14/wiki/Smooth-Snow-Tool)** - **UPDATED** 
 
 > **[Type Replace](https://github.com/Brennian/Arceon-1.14/wiki/Type-Replace)** - **FIXED WALLS ON 1.16** 
 
