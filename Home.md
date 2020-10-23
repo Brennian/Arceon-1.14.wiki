@@ -8,7 +8,7 @@
 
 **[🠜 1.8-1.13 Wiki](https://github.com/Brennian/Arceon/wiki)**
 
-> [Arceon **v0.1.3** ](https://www.patreon.com/posts/41162118) - [1.14+] 
+> [Arceon **v0.1.3** ](https://www.patreon.com/posts/43031690) - [1.14+] 
 
 ## **General Commands**
 
