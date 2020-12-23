@@ -8,9 +8,9 @@
 
 **[🠜 1.8-1.13 Wiki](https://github.com/Brennian/Arceon/wiki)**
 
-> [Arceon FAWE **v0.1.4**](https://www.patreon.com/posts/44000343) - [1.14+]
+> [Arceon Fawe **v0.1.4**](https://www.patreon.com/posts/44000343) - [1.14+]
 
-> [Arceon WE **v0.1.4**](https://www.patreon.com) - [1.14+] 
+> [Arceon WorldEdit **v0.1.4**](https://www.patreon.com) - [1.14+] 
 
 ## **General Commands**
 
