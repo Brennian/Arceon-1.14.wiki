@@ -2,9 +2,9 @@
 
 # **Overview**
 
-> **[Proximity mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#proximity-mask)** - **NEW**
+> **[Proximity mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#proximity-mask)**
 
-> **[Proximity3D mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#proximity3d-mask)** - **NEW**
+> **[Proximity3D mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#proximity3d-mask)**
 
 > **[Above mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#above-mask)**
 
