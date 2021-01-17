@@ -22,13 +22,15 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Brushes)** - **Added Erode Blend Brush** 
+> **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Brushes)** - **UPDATED** 
+
+> **[Masks](https://github.com/Brennian/Arceon-1.14/wiki/Masks)** - **NEW** 
 
 ## **Tools**
 
-> **[Smooth Snow Tool](https://github.com/Brennian/Arceon-1.14/wiki/Smooth-Snow-Tool)** - **UPDATED** 
+> **[Smooth Snow Tool](https://github.com/Brennian/Arceon-1.14/wiki/Smooth-Snow-Tool)**
 
-> **[Type Replace](https://github.com/Brennian/Arceon-1.14/wiki/Type-Replace)** - **FIXED WALLS ON 1.16** 
+> **[Type Replace](https://github.com/Brennian/Arceon-1.14/wiki/Type-Replace)** 
 
 > **[Revolve tool](https://github.com/Brennian/Arceon-1.14/wiki/Revolve-Tool)**
 
