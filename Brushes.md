@@ -4,7 +4,7 @@
 
 **Aliases:** `/arcbrush /ab //ab`
 
-> **[Erode Blend brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#erode-blend-brush)** - **NEW**
+> **[Erode Blend brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#erode-blend-brush)** - **UPDATED**
 
 > **[Cube brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#cube-brush)**
 
@@ -28,7 +28,7 @@
 
 Erodes, then blend balls terrain.
 
-**Types:** Fill, Smooth, Lift and Melt.
+**Types:** Fill, Smooth, Lift, Melt and Clear.
 
 ![](https://i.imgur.com/WDsoRdv.png)
 
