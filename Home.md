@@ -8,7 +8,7 @@
 
 **[🠜 1.8-1.13 Wiki](https://github.com/Brennian/Arceon/wiki)**
 
-> [Arceon Fawe **v0.1.5**](https://www.patreon.com/posts/46319008) - [1.15+]
+> [Arceon Fawe **v0.1.5**](https://www.patreon.com/posts/46319008) - [1.14+]
 
 > [Arceon WorldEdit **v0.1.4**](https://www.patreon.com/posts/45716153) - [1.14+] 
 
