@@ -22,11 +22,17 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Brushes)** - **UPDATED** 
+> **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Brushes)**
 
-> **[Masks](https://github.com/Brennian/Arceon-1.14/wiki/Masks)** - **NEW** 
+> **[Masks](https://github.com/Brennian/Arceon-1.14/wiki/Masks)**
+
+> **[Patterns](https://github.com/Brennian/Arceon-1.14/wiki/Patterns)**
 
 ## **Tools**
+
+> **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)** - **UPDATED**
+
+> **[River tool](https://github.com/Brennian/Arceon-1.14/wiki/River-Tool)** - **UPDATED**
 
 > **[Smooth Snow Tool](https://github.com/Brennian/Arceon-1.14/wiki/Smooth-Snow-Tool)**
 
