@@ -22,8 +22,7 @@ Replaces one block type to another one.
 ***
 
 ### **Usage Preview:**
-![](https://i.imgur.com/PkOJvdm.png)
-![](https://i.imgur.com/nK33Z8q.png)
+![](https://i.imgur.com/PZZ4THF.png)
 
 > **//tr oak cobble**
 
