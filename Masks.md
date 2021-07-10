@@ -2,6 +2,8 @@
 
 # **Overview**
 
+> **[Angle mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#angle-mask)** - **NEW**
+
 > **[Proximity mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#proximity-mask)**
 
 > **[Proximity3D mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#proximity3d-mask)**
@@ -31,6 +33,22 @@
 > **[Voronoi mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#voronoi-mask)**
 
 > **[Fractal mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#fractal-mask)**
+
+***
+
+## **Angle Mask**
+
+**`#arcangle [minAngle] [maxAngle] [range]`**
+
+**Example:** `//replace #arcangle[0][30][2] grass`
+
+Use surface normal angle as the mask.
+
+**minAngle / maxAngle:** 0 to 90 degrees (0 is fully horizontal)
+
+**range:** distance that gets detected to get a smoother coverage (max = 2)
+
+![](https://i.imgur.com/PAzAQzS.png)
 
 ***
 
