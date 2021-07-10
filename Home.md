@@ -1,4 +1,4 @@
-
+## [**Join the Discord server**](https://discordapp.com/invite/jpRVrjd)
 
 ## **Plugin Downloads**
 
