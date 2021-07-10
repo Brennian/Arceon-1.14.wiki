@@ -28,13 +28,15 @@
 
 > **[Masks](https://github.com/Brennian/Arceon-1.14/wiki/Masks)**
 
-> **[Patterns](https://github.com/Brennian/Arceon-1.14/wiki/Patterns)**
+> **[Patterns](https://github.com/Brennian/Arceon-1.14/wiki/Patterns)** - **NEW PATTERN**
 
 ## **Tools**
 
-> **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)** - **UPDATED**
+> **[Resize tool](https://github.com/Brennian/Arceon-1.14/wiki/Resize-Tool)** - **NEW**
 
-> **[River tool](https://github.com/Brennian/Arceon-1.14/wiki/River-Tool)** - **UPDATED**
+> **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)**
+
+> **[River tool](https://github.com/Brennian/Arceon-1.14/wiki/River-Tool)**
 
 > **[Smooth Snow Tool](https://github.com/Brennian/Arceon-1.14/wiki/Smooth-Snow-Tool)**
 
@@ -50,4 +52,4 @@
 
 > **[Loft tool](https://github.com/Brennian/Arceon-1.14/wiki/Loft-Tool)** 
 
-> **[Experimental tools](https://github.com/Brennian/Arceon-1.14/wiki/Experimental-tools)**
+> **[Experimental tools](https://github.com/Brennian/Arceon-1.14/wiki/Experimental-tools)** - **NEW**
