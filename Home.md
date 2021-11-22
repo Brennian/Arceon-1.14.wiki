@@ -32,7 +32,9 @@
 
 ## **Tools**
 
-> **[Resize tool](https://github.com/Brennian/Arceon-1.14/wiki/Resize-Tool)** - **NEW**
+> **[Color Replace](https://github.com/Brennian/Arceon-1.14/wiki/Color-Replace)** - **NEW**
+
+> **[Resize tool](https://github.com/Brennian/Arceon-1.14/wiki/Resize-Tool)**
 
 > **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)**
 
