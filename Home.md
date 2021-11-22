@@ -26,7 +26,7 @@
 
 > **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Brushes)**
 
-> **[Masks](https://github.com/Brennian/Arceon-1.14/wiki/Masks)** - **NEW MASK**
+> **[Masks](https://github.com/Brennian/Arceon-1.14/wiki/Masks)**
 
 > **[Patterns](https://github.com/Brennian/Arceon-1.14/wiki/Patterns)**
 
@@ -54,4 +54,4 @@
 
 > **[Loft tool](https://github.com/Brennian/Arceon-1.14/wiki/Loft-Tool)** 
 
-> **[Experimental tools](https://github.com/Brennian/Arceon-1.14/wiki/Experimental-tools)** - **NEW**
+> **[Experimental tools](https://github.com/Brennian/Arceon-1.14/wiki/Experimental-tools)**
