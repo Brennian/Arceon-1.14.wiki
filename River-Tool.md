@@ -1,6 +1,6 @@
 **[🡄 back](https://github.com/Brennian/Arceon-1.14/wiki)**
 
-**Permission:** `worldedit.river`
+**Permission:** `arceon.tool.river`
 
 **`//river <block> <start> <end> [decline]`**
 
