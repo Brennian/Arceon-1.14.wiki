@@ -20,7 +20,9 @@
 
 ***
 
-## **Tools** `arceon.tools` `arceon.tool.*`
+## **Tools** 
+
+`arceon.tools` `arceon.tool.*`
 
 **//assetplacer** `arceon.tool.assets`
 
@@ -66,7 +68,9 @@
 
 ***
 
-## **Brushes** `arceon.brushes` `arceon.brush.*`
+## **Brushes** 
+
+`arceon.brushes` `arceon.brush.*`
 
 **//ab boulder** `arceon.brush.boulder`
 
