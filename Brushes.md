@@ -2,6 +2,8 @@
 
 # **Overview**
 
+**Permission:** `arceon.brushes` `arceon.brush.*`
+
 **Aliases:** `/arcbrush /ab //ab`
 
 > **[Erode Blend brush](https://github.com/Brennian/Arceon-1.14/wiki/Brushes#erode-blend-brush)** - **UPDATED**
