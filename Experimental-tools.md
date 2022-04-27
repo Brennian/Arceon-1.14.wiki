@@ -10,7 +10,7 @@
 
 ## **Waxing Tool**
 
-**Permission:** `worldedit.wax`
+**Permission:** `arceon.tool.wax`
 
 **`//wax`**
 
@@ -20,7 +20,7 @@ Waxes all copper blocks in your cuboid selection.
 
 ## **Fixconnect Tool**
 
-**Permission:** `worldedit.fixconnect`
+**Permission:** `arceon.tool.fixconnect`
 
 **`//fixconnect`**
 
