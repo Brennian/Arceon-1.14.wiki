@@ -1,6 +1,6 @@
 **[🡄 back](https://github.com/Brennian/Arceon-1.14/wiki)**
 
-**Permission:** `worldedit.road`
+**Permission:** `arceon.tool.road`
 
 **`//road <block> <width> [height]`**
 
