@@ -1,6 +1,6 @@
 **[🡄 back](https://github.com/Brennian/Arceon-1.14/wiki)**
 
-**Permission:** `worldedit.spike`
+**Permission:** `arceon.tool.spike`
 
 **`//spike <block> <size1> <size2> [size3]`**
 
