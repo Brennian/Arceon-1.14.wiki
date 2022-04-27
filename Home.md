@@ -14,9 +14,9 @@
 
 > [Arceon WorldEdit **v0.1.5**](https://www.patreon.com/posts/52224255) - [1.14+] - **Outdated**
 
-## **General Commands**
+## **[Permission Nodes**](https://github.com/Brennian/Arceon-1.14/wiki/Perms)**
 
-**Permission:** `worldedit.wiki`
+## **General Commands**
 
 **`//wiki`**  - sends you a link to this wiki.
 
