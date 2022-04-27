@@ -1,7 +1,7 @@
 
 **[🡄 back](https://github.com/Brennian/Arceon-1.14/wiki)**
 
-**Permission:** `worldedit.terragen`
+**Permission:** `arceon.tool.terragen`
 
 **`//terragen [noiseType] [pattern] [height] [zoom] [wave]`**
 
