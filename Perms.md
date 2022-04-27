@@ -22,31 +22,82 @@
 
 ## **Tools**
 
+**Permission Group:** `arceon.tools` `arceon.tool.*`
+
 **//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
-**//assetplacer** `arceon.tool.assets`
+
+**//colorreplace** `arceon.tool.colorreplace`
+
+**//rope** `arceon.tool.rope`
+
+**//road** `arceon.tool.road`
+
+**//arch** `arceon.tool.arch`
+
+**//spike** `arceon.tool.spike`
+
+**//roof** `arceon.tool.roof`
+
+**//fixconnect** `arceon.tool.fixconnect`
+
+**//loft** `arceon.tool.loft`
+
+**//resize** `arceon.tool.resize`
+
+**//revolve** `arceon.tool.revolve`
+
+**//river** `arceon.tool.river`
+
+**//shadow** `arceon.tool.shadow`
+
+**//smear** `arceon.tool.smear`
+
+**//smear** `arceon.tool.smear`
+
+**//smoothsnow** `arceon.tool.smoothsnow`
+
+**//terragen** `arceon.tool.terragen`
+
+**//text** `arceon.tool.text`
+
+**//typereplace** `arceon.tool.typereplace`
+
+**//wax** `arceon.tool.wax`
+
+**//wfc** `arceon.tool.wfc`
 
 ***
 
 ## **Brushes**
 
-**//assetplacer** `arceon.tool.assets`
+**Permission Group:** `arceon.brushes` `arceon.brush.*`
+
+**//ab boulder** `arceon.brush.boulder`
+
+**//ab crop** `arceon.brush.crop`
+
+**//ab erodeblend** `arceon.brush.erodeblend`
+
+**//ab cube** `arceon.brush.cube`
+
+**//ab vine** `arceon.brush.vine`
+
+**//ab spike** `arceon.brush.spike`
 
 ***
 
 ## **Permission Groups**
 
-**//assetplacer** `arceon.tool.assets`
+**All Permissions** `arceon.*`
+
+**All Tools** `arceon.tools`
+
+**All Brushes** `arceon.brushes`
+
+**Basic Tools and Brushes** `arceon.basic`
+
+**Intermediate Tools and Brushes** `arceon.intermediate`
+
+**Advanced Tools and Brushes** `arceon.advanced`
 
 ***
