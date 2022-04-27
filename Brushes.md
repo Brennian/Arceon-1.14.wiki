@@ -24,7 +24,7 @@
 
 ## **Erode Blend Brush**
 
-**Permission:** `worldedit.brush.erodeblend`
+**Permission:** `arceon.brush.erodeblend`
 
 **`/arcbrush erodeblend <size> [type]`**
 
@@ -38,7 +38,7 @@ Erodes, then blend balls terrain.
 
 ## **Cube Brush**
 
-**Permission:** `worldedit.brush.cube`
+**Permission:** `arceon.brush.cube`
 
 **`/arcbrush cube <block> [size] [snapeAngle] [height] [width]`**
 
@@ -61,7 +61,7 @@ snapeAngle = angle intervals the cubes snap on (has to be a divisor of 360)
 
 ## **Spike Brush**
 
-**Permission:** `worldedit.brush.spike`
+**Permission:** `arceon.brush.spike`
 
 **`/arcbrush spike <block> <length> <start> <end>`**
 
@@ -81,7 +81,7 @@ Uses convex selection.
 
 ## **Vine Brush**
 
-**Permission:** `worldedit.brush.vine`
+**Permission:** `arceon.brush.vine`
 
 **`/arcbrush vine <block> [size] [chance] [min][,[max]]`**
 
@@ -95,7 +95,7 @@ Uses convex selection.
 
 ## **Crop Brush**
 
-**Permission:** `worldedit.brush.crop`
+**Permission:** `arceon.brush.crop`
 
 **`/arcbrush crop <size> <min> [max]`**
 
@@ -107,7 +107,7 @@ Min and max data values between 0 and 8.
 
 ## **Revolve Brush**
 
-**Permission:** `worldedit.brush.revolve`
+**Permission:** `arceon.brush.revolve`
 
 **`/arcbrush revolve <amount> [start] [end] [heightDiff]`**
 > Uses cuboid selection.
@@ -128,7 +128,7 @@ Min and max data values between 0 and 8.
 
 ## **Boulder Brush**
 
-**Permission:** `worldedit.brush.boulder`
+**Permission:** `arceon.brush.boulder`
 
 **`/arcbrush boulder <block> [size] [amount] [height] [width]`**
 
