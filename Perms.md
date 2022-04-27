@@ -8,7 +8,7 @@
 
 > **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Perms#brushes)**
 
-> **[Permission Groups](https://github.com/Brennian/Arceon-1.14/wiki/Perms#permission_groups)**
+> **[Permission Groups](https://github.com/Brennian/Arceon-1.14/wiki/Perms#permission-groups)**
 
 ***
 
