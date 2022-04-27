@@ -1,7 +1,7 @@
 
 **[🡄 back](https://github.com/Brennian/Arceon-1.14/wiki)**
 
-**Permission:** `worldedit.colorreplace`
+**Permission:** `arceon.tool.colorreplace`
 
 **`//colorreplace [from] [to]`**
 
