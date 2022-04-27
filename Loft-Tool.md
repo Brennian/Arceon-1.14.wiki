@@ -1,7 +1,7 @@
 
 **[🡄 back](https://github.com/Brennian/Arceon-1.14/wiki)**
 
-**Permission:** `worldedit.loft`
+**Permission:** `arceon.tool.loft`
 
 
 **`//loft clear | c`** - clears loft selection.
