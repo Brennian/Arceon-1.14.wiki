@@ -1,6 +1,6 @@
 **[🡄 back](https://github.com/Brennian/Arceon-1.14/wiki)**
 
-**Permission:** `worldedit.roof`
+**Permission:** `arceon.tool.roof`
 
 **`//roof <block> <width> [height] `**
 
