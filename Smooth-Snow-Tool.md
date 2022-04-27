@@ -1,6 +1,6 @@
 **[🡄 back](https://github.com/Brennian/Arceon-1.14/wiki)**
 
-**Permission:** `worldedit.smoothsnow`
+**Permission:** `arceon.tool.smoothsnow`
 
 **`//smoothsnow <smoothness=6> [mask] [pattern] [addedHeight=0.4]`**
 
