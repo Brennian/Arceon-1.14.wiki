@@ -20,9 +20,7 @@
 
 ***
 
-## **Tools**
-
-**Permission Group:** `arceon.tools` `arceon.tool.*`
+## **Tools** `arceon.tools` `arceon.tool.*`
 
 **//assetplacer** `arceon.tool.assets`
 
@@ -68,9 +66,7 @@
 
 ***
 
-## **Brushes**
-
-**Permission Group:** `arceon.brushes` `arceon.brush.*`
+## **Brushes** `arceon.brushes` `arceon.brush.*`
 
 **//ab boulder** `arceon.brush.boulder`
 
