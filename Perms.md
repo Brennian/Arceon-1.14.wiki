@@ -2,13 +2,29 @@
 
 # **Overview**
 
+> **[Permission Groups](https://github.com/Brennian/Arceon-1.14/wiki/Perms#permission-groups)**
+
 > **[General](https://github.com/Brennian/Arceon-1.14/wiki/Perms#general)**
 
 > **[Tools](https://github.com/Brennian/Arceon-1.14/wiki/Perms#tools)**
 
 > **[Brushes](https://github.com/Brennian/Arceon-1.14/wiki/Perms#brushes)**
 
-> **[Permission Groups](https://github.com/Brennian/Arceon-1.14/wiki/Perms#permission-groups)**
+***
+
+## **Permission Groups**
+
+**All Permissions** `arceon.*`
+
+**All Tools** `arceon.tools`
+
+**All Brushes** `arceon.brushes`
+
+**Basic Tools and Brushes** `arceon.basic`
+
+**Intermediate Tools and Brushes** `arceon.intermediate`
+
+**Advanced Tools and Brushes** `arceon.advanced`
 
 ***
 
@@ -83,21 +99,5 @@
 **//ab vine** `arceon.brush.vine`
 
 **//ab spike** `arceon.brush.spike`
-
-***
-
-## **Permission Groups**
-
-**All Permissions** `arceon.*`
-
-**All Tools** `arceon.tools`
-
-**All Brushes** `arceon.brushes`
-
-**Basic Tools and Brushes** `arceon.basic`
-
-**Intermediate Tools and Brushes** `arceon.intermediate`
-
-**Advanced Tools and Brushes** `arceon.advanced`
 
 ***
