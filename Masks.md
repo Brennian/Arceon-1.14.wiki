@@ -2,7 +2,7 @@
 
 # **Overview**
 
-> **[Angle mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#angle-mask)** - **NEW**
+> **[Angle mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#angle-mask)**
 
 > **[Proximity mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#proximity-mask)**
 
@@ -21,6 +21,7 @@
 > **[YGradient mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#ygradient-mask)**
 
 ###  Noise masks
+> **[Noise mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#noise-mask)** - **NEW**
 
 > **[Turbulence mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#turbulence-mask)**
 
@@ -129,7 +130,6 @@ replace blocks within distance to the mask.
 Min and max values are the Y coordinate.
 
 ![](https://i.imgur.com/g8HGi9O.png)
-
 ***
 
 ## **Turbulence Mask**
@@ -139,6 +139,24 @@ Min and max values are the Y coordinate.
 **Example:** `#turbulence[2]` or `#turb[2]`
 
 ![](https://i.imgur.com/xsmFCgq.png)
+
+***
+
+## **Noise Mask**
+
+**`#noise [seed] [noiseType] [coverage] [...]`**
+
+**Example:** `#noise[12345][cubic][145][8]`
+
+![](https://i.imgur.com/HavczIK.png)
+
+**Example:** `#noise[12345][perlinfractal][120][fbm][hermite][1][0.03]`
+
+![](https://i.imgur.com/xdFwCTH.png)
+
+**Example:** `#noise[69420][cellular][60][cellvalue][Natural][3][0.06][100]`
+
+![](https://i.imgur.com/07vUmEP.png)
 
 ***
 
