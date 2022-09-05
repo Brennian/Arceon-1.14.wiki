@@ -1,6 +1,6 @@
 **[🡄 back](https://github.com/Brennian/Arceon-1.14/wiki)**
 
-**Permission:** `arceon.arch`
+**Permission:** `arceon.tool.arch`
 
 **`//arch <block> <width> [height] [PillarSize] [Amount] [ArchHeight]`**
 
