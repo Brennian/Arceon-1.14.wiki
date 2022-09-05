@@ -34,24 +34,34 @@
 
 > **[Color Replace](https://github.com/Brennian/Arceon-1.14/wiki/Color-Replace)** - **NEW**
 
+> **[Arch tool](https://github.com/Brennian/Arceon-1.14/wiki/Arch-Tool)**
+
 > **[Resize tool](https://github.com/Brennian/Arceon-1.14/wiki/Resize-Tool)**
 
-> **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)**
+> **[Rope tool](https://github.com/Brennian/Arceon-1.14/wiki/Rope-Tool)**
 
-> **[River tool](https://github.com/Brennian/Arceon-1.14/wiki/River-Tool)**
+> **[Shadow tool](https://github.com/Brennian/Arceon-1.14/wiki/Shadow-Tool)**
 
-> **[Smooth Snow Tool](https://github.com/Brennian/Arceon-1.14/wiki/Smooth-Snow-Tool)**
+> **[Smooth Snow tool](https://github.com/Brennian/Arceon-1.14/wiki/Smooth-Snow-Tool)**
 
-> **[Type Replace](https://github.com/Brennian/Arceon-1.14/wiki/Type-Replace)** 
-
-> **[Revolve tool](https://github.com/Brennian/Arceon-1.14/wiki/Revolve-Tool)**
-
-> **[Spike tool](https://github.com/Brennian/Arceon-1.14/wiki/Spike-Tool)**
-
-> **[Road tool](https://github.com/Brennian/Arceon-1.14/wiki/Road-Tool)**
+> **[Smear tool](https://github.com/Brennian/Arceon-1.14/wiki/Smear-Tool)**
 
 > **[Roof tool](https://github.com/Brennian/Arceon-1.14/wiki/Roof-Tool)**
 
+> **[Spike tool](https://github.com/Brennian/Arceon-1.14/wiki/Spike-Tool)**
+
+> **[Road tool](https://github.com/Brennian/Arceon-1.14/wiki/Road-Tool)** 
+
 > **[Loft tool](https://github.com/Brennian/Arceon-1.14/wiki/Loft-Tool)** 
+
+> **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)**
+
+> **[Revolve tool](https://github.com/Brennian/Arceon-1.14/wiki/Revolve-Tool)**
+
+> **[River tool](https://github.com/Brennian/Arceon-1.14/wiki/River-Tool)**
+
+> **[Text tool](https://github.com/Brennian/Arceon-1.14/wiki/Text-Tool)** 
+
+> **[Type Replace](https://github.com/Brennian/Arceon-1.14/wiki/Type-Replace)** 
 
 > **[Experimental tools](https://github.com/Brennian/Arceon-1.14/wiki/Experimental-tools)**
