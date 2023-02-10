@@ -16,6 +16,8 @@
 
 ## **General Information**
 
+### **[Config](https://github.com/Brennian/Arceon-1.14/wiki/Config)**
+
 ### **[Permission Nodes](https://github.com/Brennian/Arceon-1.14/wiki/Perms)**
 
 **`//wiki`**  - sends you a link to this wiki.
