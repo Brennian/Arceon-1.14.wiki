@@ -36,7 +36,7 @@
 
 ## **Tools**
 
-> **[Color Replace](https://github.com/Brennian/Arceon-1.14/wiki/Color-Replace)** - **NEW**
+> **[Color Replace](https://github.com/Brennian/Arceon-1.14/wiki/Color-Replace)**
 
 > **[Arch tool](https://github.com/Brennian/Arceon-1.14/wiki/Arch-Tool)**
 
@@ -58,7 +58,7 @@
 
 > **[Loft tool](https://github.com/Brennian/Arceon-1.14/wiki/Loft-Tool)** 
 
-> **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)**
+> **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)** - **UPDATED**
 
 > **[Revolve tool](https://github.com/Brennian/Arceon-1.14/wiki/Revolve-Tool)**
 
