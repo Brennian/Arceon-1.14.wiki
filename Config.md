@@ -4,6 +4,8 @@
 
 As of update 0.4.0, Arceon now offers a config located at: `/plugins/Arceon/config.yml`
 
+If your config is missing any values, you may reference the [default config](#default-configurations) for your version.
+
 
 
 # Default Configurations
