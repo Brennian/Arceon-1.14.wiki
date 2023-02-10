@@ -28,6 +28,12 @@
 
 ***
 
+## **Management**
+
+**/arceon reload** `arceon.admin`
+
+***
+
 ## **General**
 
 **//wiki** `arceon.wiki`
