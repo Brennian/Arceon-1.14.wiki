@@ -4,6 +4,8 @@
 
 > **[Permission Groups](https://github.com/Brennian/Arceon-1.14/wiki/Perms#permission-groups)**
 
+> **[Management](https://github.com/Brennian/Arceon-1.14/wiki/Perms#management)**
+
 > **[General](https://github.com/Brennian/Arceon-1.14/wiki/Perms#general)**
 
 > **[Tools](https://github.com/Brennian/Arceon-1.14/wiki/Perms#tools)**
