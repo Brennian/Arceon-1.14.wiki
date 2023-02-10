@@ -9,6 +9,10 @@ Uses cuboid, sphere, cylinder and poly selections.
 
 Use any slab or snow patterns for the system to use slabs or snow layers for more detailing.
 
+**`//tgseed [seed]`**
+
+Allows you to set the seed of the next Terragen, make sure to use the **-s flag** or it won't work.
+
 ***
 
 **Noise types:**
