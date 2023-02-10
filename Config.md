@@ -34,10 +34,44 @@ selection-outline-particle: FLAME
 Mask toggles. \
 All masks are enabled by default.
 
+```yaml
+masks:
+  above-mask: true
+  ambient-mask: true
+  angle-mask: true
+  below-mask: true
+  cell-mask: true
+  color-mask: true
+  crack-mask: true
+  electric-mask: true
+  fractal-mask: true
+  noise-mask: true
+  proximity-3D-mask: true
+  proximity-mask: true
+  turbulence-mask: true
+  type-mask: true
+  voronoi-mask: true
+  y-gradient-mask: true
+  y-mask: true
+```
+
 ### Patterns
 
 Pattern toggles. \
 All patterns are enabled by default.
+
+```yaml
+patterns:
+  blend-pattern: true
+  cell-pattern: true
+  color-pattern: true
+  double-plant-pattern: true
+  electric-pattern: true
+  fractal-pattern: true
+  turbulence-pattern: true
+  type-pattern: true
+  voronoi-pattern: true
+```
 
 # Default Configurations
 
