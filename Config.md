@@ -6,7 +6,11 @@ As of update 0.4.0, Arceon now offers a config located at: `/plugins/Arceon/conf
 
 If your config is missing any values, you may reference the [default config](#default-configurations) for your version.
 
-The config can be reloaded with: **`/arceon reload`** *(Permission: `arceon.admin`)*
+## Reload Command
+
+**Permission:** `arceon.admin`
+
+**`/arceon reload`** - reloads the config.
 
 # Settings
 
