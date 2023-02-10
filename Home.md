@@ -20,6 +20,8 @@
 
 > ### **[Permission Nodes](https://github.com/Brennian/Arceon-1.14/wiki/Perms)**
 
+**`/arceon`** - displays version info.
+
 **`//wiki`**  - sends you a link to this wiki.
 
 **`//suggest`**  - sends you a link to [the suggestions website](https://app.feedbacky.net/b/Arceon).
