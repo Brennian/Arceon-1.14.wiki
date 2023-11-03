@@ -26,6 +26,20 @@ Find global bStats settings in: `/plugins/bStats/config.yml`
 bstats-metrics: true
 ```
 
+### Commands
+
+Command toggles. \
+If there's a conflict with any of the built-in informational commands, disable them here. \
+Note: the server must be restarted in order for updated command settings to take effect. \
+All commands are enabled by default.
+
+```yaml
+commands:
+  coffee: true
+  suggest: true
+  wiki: true
+```
+
 ### Selection Outline Particle
 
 The particle type used to outline selections (such as the Loft tool). \
@@ -33,6 +47,23 @@ Available particles can be found at: https://hub.spigotmc.org/javadocs/spigot/or
 
 ```yaml
 selection-outline-particle: FLAME
+```
+
+### Loft Tool 
+
+Loft tool settings.
+
+```yaml
+loft:
+  # Limits the maximum amount of frames per loft.
+  # Default: 50
+  max-frames: 50
+  # Limits the maximum amount of points per frame.
+  # Default: 50
+  max-points: 50
+  # If enabled, players with 'arceon.bypass.loft' will be allowed to exceed the limits above.
+  # Default: true
+  enable-bypass: true
 ```
 
 ### Masks
@@ -79,8 +110,19 @@ patterns:
   voronoi-pattern: true
 ```
 
+### Tools
+
+Tool toggles. \
+All tools are enabled by default.
+
+```yaml
+tools:
+  text-tool: true
+```
+
 # Default Configurations
 
 - [**Latest** default config](https://github.com/Brennian/Arceon-1.14/blob/master/config.yml)
+- [`v0.4.3` default config](https://github.com/Brennian/Arceon-1.14/blob/7cbba62c4955828c88a0618039283b60887e5df3/config.yml)
 - [`v0.4.0` default config](
 https://github.com/Brennian/Arceon-1.14/blob/7e696b93b8096c289c19d957d928190fe7645942/config.yml)
