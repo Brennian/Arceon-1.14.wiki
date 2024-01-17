@@ -15,7 +15,9 @@ Uses cuboid selection.
 
 **-p flag** makes the rotations regular polygon shapes
 
- **-r flag** makes the rotation reversed
+**-r flag** makes the rotation reversed
+
+**-s flag** draws all points to the start of the revolve
 
 ***
 
