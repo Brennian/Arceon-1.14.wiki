@@ -8,6 +8,10 @@
 
 > **[Type pattern](https://github.com/Brennian/Arceon-1.14/wiki/Patterns#type-pattern)**
 
+> **[Color pattern](https://github.com/Brennian/Arceon-1.14/wiki/Patterns#color-pattern)**
+
+> **[Invert pattern](https://github.com/Brennian/Arceon-1.14/wiki/Patterns#invert-pattern)**
+
 ###  Noise patterns 
 
 > **[Turbulence pattern](https://github.com/Brennian/Arceon-1.14/wiki/Patterns#turbulence-pattern)**
@@ -19,6 +23,23 @@
 > **[Fractal pattern](https://github.com/Brennian/Arceon-1.14/wiki/Patterns#fractal-pattern)**
 
 > **[Cell pattern](https://github.com/Brennian/Arceon-1.14/wiki/Patterns#cell-pattern)**
+
+***
+
+## **Invert Pattern**
+
+**`#invert`**
+
+**Example:** `//set #invert`
+
+![](https://i.imgur.com/PeUELe0.gif)
+
+***
+## **Color Pattern**
+
+**`#cc [color]`**
+
+**Example:** `//set #cc[lime]`
 
 ***
 
