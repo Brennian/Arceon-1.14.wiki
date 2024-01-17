@@ -20,8 +20,10 @@
 
 > **[YGradient mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#ygradient-mask)**
 
+> **[Color mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#color-mask)**
+
 ###  Noise masks
-> **[Noise mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#noise-mask)** - **NEW**
+> **[Noise mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#noise-mask)**
 
 > **[Turbulence mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#turbulence-mask)**
 
@@ -34,6 +36,14 @@
 > **[Voronoi mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#voronoi-mask)**
 
 > **[Fractal mask](https://github.com/Brennian/Arceon-1.14/wiki/Masks#fractal-mask)**
+
+***
+
+## **Color Mask**
+
+**`#cc [color]`**
+
+**Example:** `//replace #color[lime] #color[red]`
 
 ***
 
