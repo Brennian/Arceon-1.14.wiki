@@ -30,7 +30,7 @@
 
 > **[Masks](https://github.com/Brennian/Arceon-1.14/wiki/Masks)**
 
-> **[Patterns](https://github.com/Brennian/Arceon-1.14/wiki/Patterns)**
+> **[Patterns](https://github.com/Brennian/Arceon-1.14/wiki/Patterns)**  - **NEW PATTERN**
 
 ## **Tools**
 
@@ -56,7 +56,7 @@
 
 > **[Loft tool](https://github.com/Brennian/Arceon-1.14/wiki/Loft-Tool)** 
 
-> **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)** - **UPDATED**
+> **[Terragen](https://github.com/Brennian/Arceon-1.14/wiki/Terragen)**
 
 > **[Revolve tool](https://github.com/Brennian/Arceon-1.14/wiki/Revolve-Tool)**
 
