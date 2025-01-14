@@ -17,6 +17,7 @@
 
 * **-l flag** levels the height of the arches.
 * **-d flag** stacks down the arches.
+* **-p flag** straightens the path it follows.
 
 ***
 
