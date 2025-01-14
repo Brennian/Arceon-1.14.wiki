@@ -56,6 +56,8 @@
 
 > **[Revolve tool](https://github.com/Brennian/Arceon-1.14/wiki/Revolve-Tool)**
 
+> **[Dashes tool](https://github.com/Brennian/Arceon-1.14/wiki/Dashes-Tool)** - **NEW**
+
 > **[River tool](https://github.com/Brennian/Arceon-1.14/wiki/River-Tool)**
 
 > **[Text tool](https://github.com/Brennian/Arceon-1.14/wiki/Text-Tool)** 
