@@ -15,8 +15,8 @@ Use any slab pattern for the system to use slabs for more detailing.
 **Flags:**
 
 * **-n flag** adds noise to the road shape.
-
 * **-d flag** stacks down the road shape.
+* **-p flag** straightens the path it follows.
 
 ***
 
