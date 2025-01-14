@@ -14,6 +14,8 @@ Uses convex selection.
 
 * **-n flag** adds noise to the spike shape.
 
+* **-p flag** uses straight lines instead of a curve.
+
 ***
 
 ## **Examples:**
