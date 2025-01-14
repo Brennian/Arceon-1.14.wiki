@@ -18,6 +18,7 @@ Use any slab pattern for the system to use slabs for more detailing.
 * **-d flag** stacks down the roof shape. 
 * **-b flag** adds a bevel to start and end of the roof shape.
 * **-h flag** makes the roof hollow.
+* **-p flag** straightens the path it follows.
 
 ***
 
