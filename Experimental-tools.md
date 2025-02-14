@@ -12,7 +12,7 @@
 
 ## **Wave Function Collapse**
 
-**Permission:** `worldedit.wfc`
+**Permission:** `arceon.tool.wfc`
 
 **`//wfc <size> [symmetry] [sample]`**
 > Only works with cuboid selections.
