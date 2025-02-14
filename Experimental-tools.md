@@ -6,6 +6,30 @@
 
 > **[Fixconnect tool](https://github.com/Brennian/Arceon-1.14/wiki/Experimental-tools#fixconnect-tool)**
 
+> **[Wave Function Collapse](https://github.com/Brennian/Arceon/wiki/Experimental-tools#wave-function-collapse)** - **NEW**
+
+***
+
+## **Wave Function Collapse**
+
+**Permission:** `worldedit.wfc`
+
+**`//wfc <size> [symmetry] [sample]`**
+> Only works with cuboid selections.
+
+Creates a texture based on your selection.
+
+**symmetry =** allowed symmetries from 1 (no symmetry) to 8 (all mirrored / rotated variations).
+
+**sample =** sample size of the selection used.
+
+**Flags:**
+
+* **-s flag** makes it assume your selection is seamless.
+
+![](https://i.imgur.com/9tXAq1C.png)
+
+
 ***
 
 ## **Waxing Tool**
