@@ -4,7 +4,7 @@
 
 **[🠜 1.8-1.13 Legacy Wiki](https://github.com/Brennian/Arceon/wiki)**
 
-> [Arceon Fawe **v0.4.9**](https://www.patreon.com/posts/arceon-0-4-9-1-1-118175860) - [1.16+] 🠜 **Recommended**
+> [Arceon Fawe **v0.5.0**](https://www.patreon.com/posts/121134028) - [1.16+] 🠜 **Recommended**
 
 > [Arceon WorldEdit **v0.1.5**](https://www.patreon.com/posts/52224255) - [1.14+] - **Outdated**
 
