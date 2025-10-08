@@ -1,3 +1,8 @@
+# [NEW WIKI](https://arceon.gitbook.io/arceon-wiki)
+
+
+# Old wiki:
+
 ## [**Join the Discord server**](https://discordapp.com/invite/jpRVrjd)
 
 ## **Plugin Downloads**
