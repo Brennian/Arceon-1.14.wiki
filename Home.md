@@ -1,7 +1,7 @@
-# [NEW WIKI](https://arceon.gitbook.io/arceon-wiki)
+# [This pages are outdated please use the new gitbook documentation!](https://arceon.gitbook.io/arceon-wiki)
 
 
-# Old wiki:
+# Legacy documentation:
 
 ## [**Join the Discord server**](https://discordapp.com/invite/jpRVrjd)
 
